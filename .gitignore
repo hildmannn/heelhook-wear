@@ -1,0 +1,12 @@
+# Design tool artifacts
+project/
+chats/
+claude.md
+README.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Image slot state
+.image-slots.state.json

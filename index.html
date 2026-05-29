@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>heelhook.wear — Equipá tu academia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="hh-styles.css?v=9" />
+</head>
+<body>
+
+<div class="scrollbar"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="heelhook.wear inicio">
+      <img src="img/logo.png" class="hk-logo" alt="HK" />
+      <span class="wordmark">heelhook<b>.</b>wear</span>
+    </a>
+    <nav class="nav">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#familia">La Familia</a>
+      <a href="#somos">Somos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="header-cart js-open-cart" aria-label="Abrir carrito">
+      Pedido <span class="hc-count">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="mesh"></div>
+    <div class="hero__watermark" aria-hidden="true">HK</div>
+    <span class="hero__vlabel">Río Cuarto · Córdoba · ARG · Est. 2026</span>
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__left">
+          <span class="eyebrow">Equipamiento para academias de BJJ</span>
+          <h1>
+            <span class="h1-sm">Equipá tu</span>
+            <span class="red">academia</span>
+          </h1>
+          <p class="hero__sub">Llevá el legado al tatami. Gi, no-gi y accesorios con identidad propia — para academias que no son todas iguales.</p>
+          <div class="hero__cta">
+            <a class="btn btn--accent" href="#catalogo">Ver catálogo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost js-open-cart" href="#">Pedir por WhatsApp</a>
+          </div>
+          <div class="hero__specs">
+            <span><b>+4.391</b> luchadores</span>
+            <span class="sep">/</span>
+            <span>envíos a <b>todo el país</b></span>
+            <span class="sep">/</span>
+            <span>bordado <b>HK</b> incluido</span>
+          </div>
+        </div>
+        <div class="hero__right">
+          <div class="hero__frame">
+            <image-slot id="hero-photo" fit="cover" placeholder="Foto de gimnasio / tatami — arrastrá acá"></image-slot>
+            <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+            <div class="hero__cap"><span>HEELHOOK_WEAR / 2026</span><span class="red">● EN VIVO</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE RED ============ -->
+  <div class="marquee marquee--red" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Hecho para el tatami <span class="star">✶</span> no para la vitrina <span class="star">✶</span> Equipá tu academia <span class="star">✶</span> Llevá el legado <span class="star">✶</span> </span>
+      <span>Hecho para el tatami <span class="star">✶</span> no para la vitrina <span class="star">✶</span> Equipá tu academia <span class="star">✶</span> Llevá el legado <span class="star">✶</span> </span>
+    </div>
+  </div>
+
+  <!-- ============ CATÁLOGO ============ -->
+  <section class="section" id="catalogo">
+    <div class="wrap">
+      <div class="redline" style="margin-bottom:48px"></div>
+      <div class="section__head">
+        <div class="shead">
+          <span class="shead__idx">01</span>
+          <div>
+            <span class="kicker">El equipamiento</span>
+            <h2 class="section-title">Catá<span class="accent">logo</span></h2>
+          </div>
+        </div>
+        <p class="meta">Sets personalizados para academias y gimnasios. Gi, no-gi, bolsos y accesorios. <b>Envíos a todo el país.</b></p>
+      </div>
+
+      <div class="filters" role="tablist">
+        <button class="filter active" data-filter="todos">Todos</button>
+        <div class="filter-group">
+          <button class="filter" data-filter="gi">Gi</button>
+          <span class="subfilters" data-for="gi" hidden>
+            <span class="subfilters__arrow" aria-hidden="true">&rsaquo;</span>
+            <button class="subfilter" data-sub="pantalon">Pantalón</button>
+            <button class="subfilter" data-sub="kimono">Kimono</button>
+          </span>
+        </div>
+        <div class="filter-group">
+          <button class="filter" data-filter="no-gi">No-Gi</button>
+          <span class="subfilters" data-for="no-gi" hidden>
+            <span class="subfilters__arrow" aria-hidden="true">&rsaquo;</span>
+            <button class="subfilter" data-sub="pantalon">Pantalón</button>
+            <button class="subfilter" data-sub="remeras">Remeras</button>
+          </span>
+        </div>
+        <button class="filter" data-filter="mochilas">Mochilas</button>
+        <button class="filter" data-filter="accesorios">Accesorios</button>
+      </div>
+
+      <div class="grid">
+
+        <article class="card reveal" data-id="kimono-comp" data-name="Kimono Competencia HK" data-cat="GI" data-price="89000" data-sub="kimono">
+          <div class="card__media">
+            <span class="card__idx">01</span>
+            <span class="card__tag new">Nuevo</span>
+            <image-slot id="p-kimono-comp" src="img/kimono-competencia.png" fit="cover" placeholder="Foto kimono"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Gi · Kimono</span>
+            <h3 class="card__name">Kimono Competencia HK</h3>
+            <p class="card__desc">Bordado HK al pecho, parche en la manga. Negro combate, trenzado que aguanta el rodeo.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$89.000<small>// trenzado A2</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1" data-id="kimono-tatami" data-name="Kimono Tatami Clásico" data-cat="GI" data-price="72000" data-sub="kimono">
+          <div class="card__media">
+            <span class="card__idx">02</span>
+            <span class="card__tag">Gi</span>
+            <image-slot id="p-kimono-tatami" fit="cover" placeholder="Foto kimono tatami — agregar luego"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Gi · Kimono</span>
+            <h3 class="card__name">Kimono Tatami Clásico</h3>
+            <p class="card__desc">El de todos los días. Pearl weave que aguanta meses de entrenamiento sin aflojar.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz out">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$72.000<small>// pearl weave</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2" data-id="rash-oni" data-name="Rashguard Oni" data-cat="NO-GI" data-price="38000" data-sub="remeras">
+          <div class="card__media">
+            <span class="card__idx">03</span>
+            <span class="card__tag new">Nuevo</span>
+            <image-slot id="p-rash-oni" src="img/rashguard-oni.png" fit="cover" placeholder="Foto rashguard"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Rashguard</span>
+            <h3 class="card__name">Rashguard Oni</h3>
+            <p class="card__desc">Manga larga, estampa full. Tela compresiva que no se rinde en el grappling.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz out">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$38.000<small>// manga larga</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="rash-legado" data-name="Rashguard Legado M/L" data-cat="NO-GI" data-price="36000" data-sub="remeras">
+          <div class="card__media">
+            <span class="card__idx">04</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-rash-legado" fit="cover" placeholder="Foto rashguard — agregar luego"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Rashguard</span>
+            <h3 class="card__name">Rashguard Legado M/L</h3>
+            <p class="card__desc">Costuras planas que no rozan. Bordado al pecho, negro sobre rojo legado.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz out">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$36.000<small>// manga larga</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1" data-id="rash-armor" data-name="Rashguard Armor M/C" data-cat="NO-GI" data-price="32000" data-sub="remeras">
+          <div class="card__media">
+            <span class="card__idx">05</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-rash-armor" src="img/rashguard-armor.png" fit="cover" placeholder="Foto rashguard"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Rashguard</span>
+            <h3 class="card__name">Rashguard Armor M/C</h3>
+            <p class="card__desc">Manga corta, calce ajustado. Para los días de calor en los que igual se entrena duro.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$32.000<small>// manga corta</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2" data-id="rash-cuartos" data-name="Rashguard Cuartos" data-cat="NO-GI" data-price="34000" data-sub="remeras">
+          <div class="card__media">
+            <span class="card__idx">06</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-rash-cuartos" src="img/rashguard-cuartos.png" fit="cover" placeholder="Foto rashguard"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Rashguard</span>
+            <h3 class="card__name">Rashguard Cuartos</h3>
+            <p class="card__desc">Diseño en bloques, tela liviana. Respira en el rodeo largo sin pesarte.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz out">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$34.000<small>// manga corta</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="conj-brasil" data-name="Conjunto No-Gi Brasil" data-cat="NO-GI" data-price="58000" data-sub="remeras pantalon">
+          <div class="card__media">
+            <span class="card__idx">07</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-conj-brasil" src="img/conjunto-brasil.png" fit="cover" placeholder="Foto conjunto"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Conjunto</span>
+            <h3 class="card__name">Conjunto No-Gi Brasil</h3>
+            <p class="card__desc">Rashguard manga corta + short híbrido. La bandera bien puesta para competir afuera.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz out">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$58.000<small>// rash + short</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1" data-id="conj-flow" data-name="Conjunto Flow Roll" data-cat="NO-GI" data-price="54000" data-sub="remeras pantalon">
+          <div class="card__media">
+            <span class="card__idx">08</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-conj-flow" src="img/conjunto-flowroll.png" fit="cover" placeholder="Foto conjunto"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Conjunto</span>
+            <h3 class="card__name">Conjunto Flow Roll</h3>
+            <p class="card__desc">Gris tatami con detalle reflectivo. Manga larga + short para el drilling sin parar.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz out">XXL</span><span class="sz">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$54.000<small>// rash + short</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2" data-id="short-rojo" data-name="Short Fight Rojo" data-cat="NO-GI" data-price="28000" data-sub="pantalon">
+          <div class="card__media">
+            <span class="card__idx">09</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-short-rojo" src="img/short-fight-rojo.png" fit="cover" placeholder="Foto short"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Short</span>
+            <h3 class="card__name">Short Fight Rojo</h3>
+            <p class="card__desc">Cierre velcro y cordón interno. Movilidad total para guardar, pasar y rematar.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$28.000<small>// grappling fit</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="short-puno" data-name="Short Grappling Puño" data-cat="NO-GI" data-price="26000" data-sub="pantalon">
+          <div class="card__media">
+            <span class="card__idx">10</span>
+            <span class="card__tag">No-Gi</span>
+            <image-slot id="p-short-puno" src="img/short-puno.png" fit="cover" placeholder="Foto short"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">No-Gi · Short</span>
+            <h3 class="card__name">Short Grappling Puño</h3>
+            <p class="card__desc">El estampado puño que ya es marca de la casa. Tela rip-stop liviana, calce libre.</p>
+            <div class="card__sizes"><span class="lbl">Talles</span><span class="sz out">S</span><span class="sz">M</span><span class="sz">XL</span><span class="sz">XXL</span><span class="sz out">XXXL</span></div>
+            <div class="card__foot"><div class="card__price">$26.000<small>// rip-stop</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1" data-id="bolso-hk" data-name="Bolso de Entrenamiento HK" data-cat="MOCHILAS" data-price="46000">
+          <div class="card__media">
+            <span class="card__idx">11</span>
+            <span class="card__tag new">Nuevo</span>
+            <image-slot id="p-bolso-hk" src="img/bolso-hk.png" fit="cover" placeholder="Foto bolso"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Mochilas · Bolso</span>
+            <h3 class="card__name">Bolso de Entrenamiento HK</h3>
+            <p class="card__desc">Aguanta el gi mojado, los guantes y todo. Compartimento ventilado y lona reforzada.</p>
+            <div class="card__foot"><div class="card__price">$46.000<small>// lona reforzada</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="2" data-id="mochila-tatami" data-name="Mochila Tatami" data-cat="MOCHILAS" data-price="38000">
+          <div class="card__media">
+            <span class="card__idx">12</span>
+            <span class="card__tag">Mochila</span>
+            <image-slot id="p-mochila-tatami" fit="cover" placeholder="Foto mochila — agregar luego"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Mochilas · Mochila</span>
+            <h3 class="card__name">Mochila Tatami</h3>
+            <p class="card__desc">Para llevar todo al gimnasio sin dramas. Bordado HK y correas acolchadas.</p>
+            <div class="card__foot"><div class="card__price">$38.000<small>// uso diario</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="faixa-comp" data-name="Faixa Competencia" data-cat="ACCESORIOS" data-price="18000">
+          <div class="card__media">
+            <span class="card__idx">13</span>
+            <span class="card__tag">Faixa</span>
+            <image-slot id="p-faixa-comp" fit="cover" placeholder="Foto faixa — agregar luego"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Accesorios · Faixa</span>
+            <h3 class="card__name">Faixa Competencia</h3>
+            <p class="card__desc">Cinturón rígido, costura reforzada. El que no se afloja en pleno combate.</p>
+            <div class="card__foot"><div class="card__price">$18.000<small>// A2 rígido</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <article class="card reveal" data-d="1" data-id="faixa-premium" data-name="Faixa Premium" data-cat="ACCESORIOS" data-price="22000">
+          <div class="card__media">
+            <span class="card__idx">14</span>
+            <span class="card__tag">Faixa</span>
+            <image-slot id="p-faixa-premium" fit="cover" placeholder="Foto faixa — agregar luego"></image-slot>
+          </div>
+          <div class="card__body">
+            <span class="card__cat">Accesorios · Faixa</span>
+            <h3 class="card__name">Faixa Premium</h3>
+            <p class="card__desc">Algodón premium con barra negra. Blanca, azul, violeta, marrón o negra.</p>
+            <div class="card__foot"><div class="card__price">$22.000<small>// todos los grados</small></div></div>
+            <button class="card__add"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span class="lbl">Agregar al carrito</span></button>
+          </div>
+        </article>
+
+        <div class="grid-empty" hidden>Pronto sumamos productos en esta categoría.</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE OUTLINE ============ -->
+  <div class="marquee marquee--out" aria-hidden="true">
+    <div class="marquee__track">
+      <span>GI <span class="star">✶</span> NO-GI <span class="star">✶</span> MOCHILAS <span class="star">✶</span> FAIXAS <span class="star">✶</span> BORDADO HK <span class="star">✶</span> </span>
+      <span>GI <span class="star">✶</span> NO-GI <span class="star">✶</span> MOCHILAS <span class="star">✶</span> FAIXAS <span class="star">✶</span> BORDADO HK <span class="star">✶</span> </span>
+    </div>
+  </div>
+
+  <!-- ============ LA FAMILIA HABLA ============ -->
+  <section class="section" id="familia">
+    <div class="wrap">
+      <div class="redline" style="margin-bottom:48px"></div>
+      <div class="section__head">
+        <div class="shead">
+          <span class="shead__idx">02</span>
+          <div>
+            <span class="kicker">Academias que ya eligieron su legado</span>
+            <h2 class="section-title">La familia <span class="accent">habla</span></h2>
+          </div>
+        </div>
+        <p class="meta">No son reseñas corporativas. Son mensajes de luchadores y academias reales.</p>
+      </div>
+
+      <div class="testi-grid">
+        <article class="testi reveal">
+          <div class="testi__top"><span class="mono"><span class="dot">●</span> Academia</span><div class="mark">&ldquo;</div></div>
+          <q>Pedimos los kimonos para toda la academia con nuestro escudo. Llegaron a Mendoza en cuatro días y la tela es otra cosa. Los pibes no se los quieren sacar.</q>
+          <div class="testi__who"><span class="av">A</span><div><div class="nm">Academia Cerro</div><div class="loc">Godoy Cruz, Mendoza</div></div></div>
+        </article>
+
+        <article class="testi gold reveal" data-d="1">
+          <div class="testi__top"><span class="stars">★★★★★</span><span class="mono">Verificado</span></div>
+          <q>Probé medio Instagram buscando no-gi que aguante. El conjunto de heelhook lleva un año de rodeo duro y sigue entero. No me cambio más.</q>
+          <div class="testi__who"><span class="av">M</span><div><div class="nm">Mauro &ldquo;Tobillo&rdquo; Sosa</div><div class="loc">Río Cuarto, Córdoba</div></div></div>
+        </article>
+
+        <article class="testi reveal" data-d="2">
+          <div class="testi__top"><span class="mono"><span class="dot">●</span> Team</span><div class="mark">&ldquo;</div></div>
+          <q>Compramos los bolsos para los que viajan a competir. Identidad propia, todos iguales, y el equipo entra en confianza apenas se lo cuelga al hombro.</q>
+          <div class="testi__who"><span class="av">L</span><div><div class="nm">Team Leão BJJ</div><div class="loc">Villa María, Córdoba</div></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOMOS HEELHOOK ============ -->
+  <section class="section about" id="somos">
+    <span class="about__bgtype" aria-hidden="true">Heelhook</span>
+    <div class="wrap">
+      <div class="redline" style="margin-bottom:54px"></div>
+      <div class="about__grid">
+        <div class="about__media reveal">
+          <image-slot id="about-photo" src="img/about-tatami.png" fit="cover" placeholder="Foto atleta entrenando"></image-slot>
+          <span class="badge">// EN EL TATAMI</span>
+        </div>
+        <div>
+          <div class="shead">
+            <span class="shead__idx">03</span>
+            <div>
+              <span class="kicker">Somos heelhook</span>
+              <h2 class="section-title">Nacidos en el <span class="accent">tatami</span></h2>
+            </div>
+          </div>
+          <p class="lead">Arrancamos en Río Cuarto fabricando para nuestra propia academia porque no encontrábamos gear con identidad. Hoy equipamos academias en todo el país: gi, no-gi, bolsos y accesorios, con tu escudo bordado y la marca HK adentro. Hecho para el tatami, no para la vitrina.</p>
+          <div class="stats">
+            <div class="stat reveal"><div class="n"><span class="accent" data-count="4391">0</span></div><div class="l">Luchadores</div></div>
+            <div class="stat reveal" data-d="1"><div class="n">Todo</div><div class="l">El país</div></div>
+            <div class="stat reveal" data-d="2"><div class="n">Río Cuarto</div><div class="l">Córdoba, AR</div></div>
+          </div>
+          <a class="btn btn--ghost" href="https://instagram.com/heelhook.wear" target="_blank" rel="noopener">Seguinos en Instagram <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contacto">
+  <div class="wrap">
+    <div class="footer-seal">
+      <img src="img/logo.png" class="hk-logo hk-logo--lg" alt="heelhook.wear" />
+    </div>
+    <div class="footer-cols">
+      <div class="fcol">
+        <h4>// Productos</h4>
+        <ul>
+          <li><a href="#catalogo">Kimonos / Gi</a></li>
+          <li><a href="#catalogo">No-Gi</a></li>
+          <li><a href="#catalogo">Bolsos y mochilas</a></li>
+          <li><a href="#catalogo">Faixas y accesorios</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>// Contacto</h4>
+        <a class="footer-wa js-open-cart" href="#">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.96.57 3.78 1.56 5.32L2 22l4.9-1.6a9.9 9.9 0 0 0 5.14 1.42c5.46 0 9.9-4.45 9.9-9.9a9.82 9.82 0 0 0-9.9-9.84zm0 1.8a8.04 8.04 0 0 1 8.08 8.09c0 4.46-3.63 8.08-8.08 8.08a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.06 1 1.02-2.98-.2-.31a8.08 8.08 0 0 1-1.24-4.32c0-4.46 3.63-8.08 8.09-8.08zm4.62 10.16c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.56.13-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.14-1.19-.06-.1-.22-.16-.47-.28z"/></svg>
+          +54 358 418 4241
+        </a>
+        <ul style="margin-top:16px">
+          <li>Pedidos por WhatsApp</li>
+          <li>Río Cuarto, Córdoba</li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>// Seguinos</h4>
+        <ul>
+          <li><a href="https://instagram.com/heelhook.wear" target="_blank" rel="noopener">@heelhook.wear</a></li>
+          <li>Envíos a todo el país</li>
+          <li>Sets para academias y gimnasios</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      heelhook.wear © 2026 — Río Cuarto, Córdoba, Argentina. Todas las marcas y escudos de academias pertenecen a sus respectivos dueños. Hecho en el tatami.
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING CART ============ -->
+<button class="cart-fab js-open-cart" data-empty="1" aria-label="Abrir carrito">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.3 12.3a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg>
+  <span class="fab-count">0</span>
+</button>
+
+<div class="cart-overlay"></div>
+<aside class="cart-panel" aria-label="Tu pedido">
+  <div class="cart-panel__head">
+    <div>
+      <div class="sub">// Tu pedido</div>
+      <h2>El parte de guerra</h2>
+    </div>
+    <button class="cart-close js-close-cart" aria-label="Cerrar carrito">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div class="cart-items"></div>
+
+  <div class="cart-empty">
+    <div class="seal-ghost">HK</div>
+    <p>Todavía no elegiste nada — el tatami te está esperando.</p>
+  </div>
+
+  <div class="cart-foot">
+    <div class="cart-foot__row">
+      <span class="lbl">Total estimado</span>
+      <span class="total">$0</span>
+    </div>
+    <a class="cart-wa" href="#" target="_blank" rel="noopener" disabled>
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.9c0 1.96.57 3.78 1.56 5.32L2 22l4.9-1.6a9.9 9.9 0 0 0 5.14 1.42c5.46 0 9.9-4.45 9.9-9.9a9.82 9.82 0 0 0-9.9-9.84zm0 1.8a8.04 8.04 0 0 1 8.08 8.09c0 4.46-3.63 8.08-8.08 8.08a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.06 1 1.02-2.98-.2-.31a8.08 8.08 0 0 1-1.24-4.32c0-4.46 3.63-8.08 8.09-8.08zm4.62 10.16c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.56.13-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.16 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.14-1.19-.06-.1-.22-.16-.47-.28z"/></svg>
+      Confirmar por WhatsApp !!
+    </a>
+    <p class="cart-foot__note">Te abrimos el chat con tu pedido ya escrito. Coordinás envío y pago ahí mismo.</p>
+  </div>
+</aside>
+
+<script src="image-slot.js"></script>
+<script src="hh-app.js?v=6"></script>
+<script src="hh-fx.js?v=7"></script>
+</body>
+</html>
