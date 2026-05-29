@@ -244,7 +244,34 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* ---------- grid ---------- */
 .grid { margin-top: 28px; display: grid; gap: 16px; grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 960px){ .grid { grid-template-columns: repeat(2,1fr); } }
-@media (max-width: 540px){ .grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px){ .grid { grid-template-columns: repeat(3,1fr); gap: 8px; } }
+
+/* ---- compact card at 3-col mobile ---- */
+@media (max-width: 600px) {
+  .card__body    { padding: 8px 8px 10px; }
+  .card__cat     { display: none; }
+  .card__name    { font-size: 12px; line-height: 1.15; margin: 4px 0 0; }
+  .card__desc    { display: none; }
+  .card__sizes   { gap: 3px; margin-top: 6px; }
+  .card__sizes .lbl { display: none; }
+  .card__sizes .sz  { min-width: 18px; padding: 3px 4px; font-size: 9px; }
+  .card__foot    { margin-top: 8px; }
+  .card__price   { font-size: 15px; }
+  .card__price small { display: none; }
+  /* add button: solo ícono */
+  .card__add     { padding: 10px 4px; }
+  .card__add .lbl { display: none; }
+  .card__add svg { width: 13px; height: 13px; }
+  /* added state: mostrar cantidad */
+  .card__add.added .lbl { display: block; font-size: 9px; letter-spacing: 0; }
+  .card__tag  { font-size: 8px; padding: 3px 5px; top: 7px; left: 7px; }
+  .card__idx  { font-size: 18px; }
+  /* pick-size: agrandar un poco los talles para que sean tapeables */
+  .card.picking-size .card__sizes .sz:not(.out) { padding: 6px 5px; }
+}
+
+/* ---- fix scroll-blocking touch on cards (image-slot captura touch para drag) ---- */
+.card, image-slot { touch-action: pan-y; }
 
 .card { position: relative; background: var(--color-depth); display: flex; flex-direction: column; border: 1px solid var(--line-2); overflow: hidden; transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s; }
 .card::before { content: ""; position: absolute; left: 0; top: 0; width: 3px; height: 100%; background: var(--color-accent); transform: scaleY(0); transform-origin: top; transition: transform .4s var(--ease); z-index: 6; }

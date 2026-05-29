@@ -339,6 +339,9 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { closeCart(); cancelPickSize(); }
     });
+    window.addEventListener('scroll', function () {
+      if (document.querySelector('.card.picking-size')) cancelPickSize();
+    }, { passive: true });
 
     initFilters();
     initFilterCounts();
